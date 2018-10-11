@@ -12,3 +12,4 @@
 * [Node Node Package Manager](https://www.npmjs.com/)
 * A git client
 * Heroku CLI for [deploy](https://www.npmjs.com/)
+* [Postman](https://www.getpostman.com/) for testing purposes
