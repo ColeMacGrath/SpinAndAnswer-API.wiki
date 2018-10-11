@@ -1,0 +1,11 @@
+1. Go to folder path by terminal
+2. Initialize the application by `node app.js` if you're running only local, by `heroku web local` if you are already logged in Heroku or by nodemon if you prefer it
+## Local testing
+* For local testing you need to change the postman URL for your local one, then run
+## Online testing
+* For online testing just run postman collection
+## Types of tests
+### Postive
+In these test cases you will always get affirmative response codes, that is, they will always be supposed to be executed correctly
+### Negative
+In these test cases you will always get negative response codes, they will always be supposed to be executed incorrectly
