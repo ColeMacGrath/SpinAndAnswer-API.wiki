@@ -1,4 +1,4 @@
-# Wiki
+## Wiki
 * [Home](https://github.com/ColeMacGrath/SpinAndAnswer-API/wiki)
 * [About Game](https://github.com/ColeMacGrath/SpinAndAnswer-API/wiki/About-Game)
 ## Getting started
