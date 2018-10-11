@@ -1,1 +1,1 @@
-Welcome to the SpinAndAnswer-API wiki! A trivia game.
+# Welcome to the SpinAndAnswer-API wiki! A trivia game.
