@@ -3,7 +3,7 @@
 ## Local testing
 * For local testing you need to change the postman URL for your local one, then run
 ## Online testing
-* For online testing just run postman collection
+* For online testing just run [postman collection](https://1drv.ms/u/s!ArVWVB2r2uzhgfJBxqT5DZTiWEJxig)
 ## Types of tests
 ### Postive
 In these test cases you will always get affirmative response codes, that is, they will always be supposed to be executed correctly
