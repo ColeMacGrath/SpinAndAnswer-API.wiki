@@ -4,10 +4,11 @@
 * Linux Distributions x86 / x64
 * Linux Distributions ARM
 ## Browsers
-* Internet Explorer 9 or above
-* Safari 9 or above
-* Chrome 32 or above
-* Firefox 50 or above
+* Internet Explorer 11 or above
+* Microsoft Edge 17 or above
+* Safari 11 or above
+* Chrome 49 or above
+* Firefox 61 or above
 ## Packages
 * [Node Node Package Manager](https://www.npmjs.com/)
 * A git client
