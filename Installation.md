@@ -8,4 +8,4 @@
 * [Nodemon](https://nodemon.io/)
 * [Dotenv](https://www.npmjs.com/package/dotenv)
 4. Data Base Management System Installation (MySQL)
-5. Run the scripts in the [database.sql](google.com) file
+5. Run the scripts in the [database.sql](https://1drv.ms/u/s!ArVWVB2r2uzhgfI1fxe-B55MMeAAgg) file
