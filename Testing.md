@@ -5,7 +5,6 @@
 * Ensure [database](https://1drv.ms/u/s!ArVWVB2r2uzhgfI1fxe-B55MMeAAgg) is created with the correct parameters
 ## Online testing
 * For online testing just run [postman collection](https://1drv.ms/u/s!ArVWVB2r2uzhgfJBxqT5DZTiWEJxig)
-* It is important to note that when creating a game a response code 204 will be sent, this is because is supposed to be redirected and was made browsers and postman does not do as a navigator does.
 ## Types of tests
 ### Postive
 In these test cases you will always get affirmative response codes, that is, they will always be supposed to be executed correctly
