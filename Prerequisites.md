@@ -14,3 +14,5 @@
 * A git client
 * Heroku CLI for [deploy](https://www.npmjs.com/)
 * [Postman](https://www.getpostman.com/) for testing purposes
+* [Mailer](https://nodemailer.com/about/)
+* [bcryptjs](https://www.npmjs.com/package/bcryptjs)
