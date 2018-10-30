@@ -25,3 +25,13 @@ If you want to create a custom token, you must use the following structure:
 * expires: Number of hours it will take the token to expire since its creation
 * type: "s" = session (168 hours by default), "r" restore password (6 hours by default)
 * active: Indicates if the token is still valid
+## Users for test
+### Admin
+* Mail: rolesaji@gmail.com
+* Password: rosa
+### User (without admin privileges)
+* Mail: Dianagac97@gmail.com
+* Password: diana
+### User (with expired session)
+* Mail: juan@gmail.com
+* Password: juanito
