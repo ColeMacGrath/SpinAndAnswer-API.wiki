@@ -10,7 +10,7 @@
 In these test cases you will always get affirmative response codes, that is, they will always be supposed to be executed correctly
 ### Negative
 In these test cases you will always get negative response codes, they will always be supposed to be executed incorrectly
-## distribution of the folders
+## Folders distributions
 * Admin: The tests within this folder will be executed as a user with administrator privileges and will have access to all routes without restrictions
 * User: The tests within this folder will be executed as a user without administrator privileges and will be restricted in several requests
 * Expired Session: The tests within this folder will be executed as a user without administrator privileges, in addition the session will be expired so it won't have access to almost any site except login, start screen and password recovery
