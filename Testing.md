@@ -25,5 +25,3 @@ If you want to create a custom token, you must use the following structure:
 * expires: Number of hours it will take the token to expire since its creation
 * type: "s" = session (168 hours by default), "r" restore password (6 hours by default)
 * active: Indicates if the token is still valid
-### Usage example in postman
-![Usage Example](https://1drv.ms/u/s!ArVWVB2r2uzhgpFsP88My9Y3i9aqQQ)
