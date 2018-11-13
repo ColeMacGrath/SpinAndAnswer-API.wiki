@@ -5,7 +5,7 @@
 * Ensure [database](https://1drv.ms/u/s!ArVWVB2r2uzhgpFrh58BmGmSjAYh4A) is created with the correct parameters
 ## Online testing
 * For online testing just run [postman collection](https://1drv.ms/u/s!ArVWVB2r2uzhgpFqcXVkW3q5PrZjHA)
-## Testing
+## Testing Note
 For testing purposes two types of users shown below have been created, for run postman Collection just log in with any of the accounts.
 ### Permissions
 * Non-Admin Users:
